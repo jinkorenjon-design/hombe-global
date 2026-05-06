@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed-variant": "#92001c",
+                    "error-container": "#93000a",
+                    "primary-fixed-dim": "#ffb3b1",
+                    "background": "#2a2d30",
+                    "on-error-container": "#ffdad6",
+                    "surface": "#2a2d30",
+                    "surface-variant": "#3e4246",
+                    "on-secondary-fixed": "#1a1c1c",
+                    "inverse-on-surface": "#f0f1f2",
+                    "inverse-primary": "#bf0229",
+                    "tertiary": "#c6c6c9",
+                    "on-primary-fixed": "#410007",
+                    "surface-container-low": "#33373a",
+                    "outline": "#ac8887",
+                    "primary-fixed": "#ffdad8",
+                    "on-tertiary-fixed-variant": "#454749",
+                    "on-background": "#f8f9fa",
+                    "outline-variant": "#5c403f",
+                    "on-primary": "#680011",
+                    "tertiary-fixed": "#e2e2e5",
+                    "on-error": "#690005",
+                    "surface-container-lowest": "#202325",
+                    "surface-dim": "#2a2d30",
+                    "surface-container-high": "#3e4246",
+                    "on-primary-container": "#ffdad8",
+                    "surface-container-highest": "#494e53",
+                    "on-secondary-container": "#e0e0e0",
+                    "on-secondary": "#2f3131",
+                    "secondary-fixed": "#e2e2e2",
+                    "primary-container": "#c8102e",
+                    "surface-tint": "#ffb3b1",
+                    "on-surface-variant": "#e5bdbb",
+                    "secondary-fixed-dim": "#c6c6c6",
+                    "surface-container": "#383c40",
+                    "surface-bright": "#4f5459",
+                    "inverse-surface": "#f8f9fa",
+                    "on-surface": "#f8f9fa",
+                    "primary": "#ffb3b1",
+                    "secondary": "#c6c6c6",
+                    "on-tertiary": "#2f3133",
+                    "error": "#ffb4ab"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "md": "24px",
+                    "lg": "48px",
+                    "xs": "4px",
+                    "base": "8px",
+                    "margin": "40px",
+                    "sm": "12px",
+                    "xl": "80px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "display-xl": ["Manrope"],
+                    "body-md": ["Manrope"],
+                    "body-lg": ["Manrope"],
+                    "headline-md": ["Manrope"],
+                    "label-caps": ["Manrope"],
+                    "headline-lg": ["Manrope"]
+            },
+            "fontSize": {
+                    "display-xl": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .denim-texture {
+            background-color: #2a2d30;
+            background-image: radial-gradient(circle at 2px 2px, rgba(255,255,255,0.05) 1px, transparent 0);
+            background-size: 4px 4px;
+        }
+        .metallic-red {
+            background: linear-gradient(135deg, #c8102e 0%, #680011 100%);
+            box-shadow: inset 0 1px 0 rgba(255,255,255,0.2), 0 4px 12px rgba(200, 16, 46, 0.4);
+        }
+        .metallic-silver {
+            background: linear-gradient(135deg, #e2e2e2 0%, #b5b5b5 100%);
+            box-shadow: inset 0 1px 0 rgba(255,255,255,0.4);
+        }
+        .rim-light {
+            box-shadow: inset 0 1px 0 0 rgba(255,255,255,0.1);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-background antialiased overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<nav class="bg-[#1e2022]/95 backdrop-blur-xl fixed top-0 left-0 w-full z-50 flex justify-between items-center px-10 py-5 border-b border-white/10 shadow-2xl">
+<div class="flex items-center">
+<img alt="JF Global Music Logo" class="h-12 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0uh2ID9sZePYOEfCWf8VYIeLs9jiDVj8_naYoYkePeb3I55hxFkJDVqxx0SYwrwjRYyUvlmFqcKdEZZRmiUJ3QrM7xIGsh2kQHVTU8MQPWAa0yMe8Nuzb0Xd1v46PLeUwA6mC3vjUH_--_sbMJwg40TFllzyVSGecR6ONSnA2wUVSuuhEI06_Hs0y2uwITxYST8512txzPIQLXdTWjlvhC2FGR2Cvq98wTtupoYJSN6y1Q1VRoQJ-7uYcBPs6XQMpSUWwjcEiHJtrA"/>
+</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-manrope tracking-tighter uppercase font-semibold text-xs text-red-500 relative after:content-[''] after:absolute after:-left-3 after:top-1/2 after:-translate-y-1/2 after:w-1 after:h-4 after:bg-red-500 after:shadow-[0_0_8px_#C8102E]" href="#">Home</a>
+<a class="font-manrope tracking-tighter uppercase font-semibold text-xs text-zinc-300 hover:text-white transition-all duration-300" href="#">Artists</a>
+<a class="font-manrope tracking-tighter uppercase font-semibold text-xs text-zinc-300 hover:text-white transition-all duration-300" href="#">Services</a>
+<a class="font-manrope tracking-tighter uppercase font-semibold text-xs text-zinc-300 hover:text-white transition-all duration-300" href="#">Contact</a>
+</div>
+<button class="bg-primary-container text-on-primary-container px-6 py-2 font-manrope tracking-tighter uppercase font-semibold text-xs metallic-red active:scale-95 transition-transform">Inquire</button>
+</nav>
+<main class="pt-[88px]">
+<!-- Position 1: New High-Impact Concert Hero Section -->
+<section class="relative h-[85vh] flex items-center overflow-hidden">
+<img alt="Concert Hero" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBL67uNbQrqytfgnJfPm6dKulOtTWAIpFtP0hbLGeNsArAi65zDA8OVTgM51a4CVtbhvQMZPV5v2iC0t7dqTb8YRkqC_rlXSMn6IGjDIfYfQ6YVaK1ATOxqRbrb5smJk721yprPKlqLwekgWOWnx7KKY57kxFvYUwOAI1G_2Pw4GSvEXkZ_bJ2B0gotyw6dayAk6b4b8YAorqFrsmkfiEKdd6twkAPb6u9L1VZ-hWXRbc5oG5QlmSN1DVZ_ognO_1p4l8Ws7nqa5NQ"/>
+<div class="absolute inset-0 bg-gradient-to-r from-[#2a2d30] via-[#2a2d30]/60 to-transparent"></div>
+<div class="container mx-auto px-margin relative z-10">
+<div class="max-w-2xl">
+<span class="font-label-caps text-primary uppercase tracking-[0.4em] block mb-4 drop-shadow-md">World Tour 2024</span>
+<h1 class="font-display-xl text-display-xl text-white mb-2 leading-none drop-shadow-lg">CYBERIA ARCANE</h1>
+<p class="font-headline-md text-headline-md text-zinc-100 mb-8 drop-shadow-md">Live at The Zenith Arena • Dec 15</p>
+<button class="px-12 py-5 metallic-red font-label-caps text-on-primary-container uppercase tracking-[0.2em] rounded-sm transition-transform active:scale-95 text-lg">Buy Tickets</button>
+</div>
+</div>
+</section>
+<!-- Position 2: Global Artist Roster -->
+<section class="py-xl bg-surface-container-low border-y border-white/5">
+<div class="container mx-auto px-margin">
+<div class="flex justify-between items-end mb-12">
+<div>
+<span class="font-label-caps text-primary uppercase mb-2 block">Featured Talent</span>
+<h2 class="font-headline-lg text-headline-lg text-white">Global Artist Roster</h2>
+</div>
+<a class="font-label-caps text-secondary border-b border-secondary/30 pb-1 hover:text-primary transition-colors" href="#">See all artists</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Artist 1: Cyberia Arcane -->
+<div class="group relative overflow-hidden rim-light bg-surface-container-highest aspect-[3/4]">
+<img alt="Cyberia Arcane" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqpcCUPh74a-QS2FnCMb_yve8tIwyjHXt2lARNSWF1Z3B_hINwYqIknW0bUKo71rQprwHBFhJSHGWyAkEWQ0gAZBfUyqcq9VROMGvBcaBA711Blg_7frCOvLb7MMn7EGNzi8ReK0hcmbJGX8kZiLmRIem96aY6dRXUGEKmY4zAQnE84yGwiXKx7fY8R5hVWqrQJ2C-6NO4ywxsvryJl_FomsFOvCZ0hvTQsDmlhKp1K-teGMXYUPxGT71loR3C98N8MMjyijpqDn0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#1e2022]/90 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 w-full p-8">
+<div class="flex items-center gap-3 mb-2">
+<div class="w-1.5 h-6 bg-primary-container shadow-[0_0_8px_#C8102E]"></div>
+<span class="font-label-caps text-primary text-[10px]">LIVE / ON TOUR</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-white">CYBERIA ARCANE</h3>
+</div>
+</div>
+<!-- Artist 2: Elara Voss -->
+<div class="group relative overflow-hidden rim-light bg-surface-container-highest aspect-[3/4]">
+<img alt="Elara Voss" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgJU2qZh9MiHe3OW0WDSpHzqvjH4suSJ1azbgRor9NhhTaSyJmTXXlQ5nqRSRss1Jfs7Ci9UWQHxa74uIt6k4E6q_BdCXhlYHCBfpkfTlKMw7rVPW3pw--CLTcLmYlgLjVQcp2UwlfPkGnJss5arKle1pDOAN13QSDoQWkkZRG3_G8RsybSQNiKUbC5yKX-9VH8FUUhg9xL7kQoSGgiVVbqXo1MX02jY6Kj7zfZQa1YHNxkaDbWLM2aDGjCZvktD_hJgJQuK6d-v0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#1e2022]/90 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 w-full p-8">
+<div class="flex items-center gap-3 mb-2">
+<div class="w-1.5 h-6 bg-secondary shadow-[0_0_8px_#b5b5b5]"></div>
+<span class="font-label-caps text-secondary text-[10px]">IN STUDIO</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-white">ELARA VOSS</h3>
+</div>
+</div>
+<!-- Artist 3: Julian Marx -->
+<div class="group relative overflow-hidden rim-light bg-surface-container-highest aspect-[3/4]">
+<img alt="Julian Marx" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2jM5V5J2WaZxQrXVZTmjPgO1XQeAMjN5AJZ_WwmL_DprM6YtvMt5DiufHgpeVqb2lsKvRMjns5bUBgpySsLyxVxSGhUGzJeqjNRoQM3V_Svr2esc7eWbE83dZUuccYHNWgEt_VMCg-5C1lvgkgp5dcyX5ObqeMHb_s_MJU8xjj53Dy3CHrQyFtRqQLeCn1pDN2lrSVCzKIQIXgVUORdFaN9RPZTGJ9oRzXfHOKNzXssaK3AEhESiO1d5rS4bl2RHmGmZD901817U"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#1e2022]/90 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 w-full p-8">
+<div class="flex items-center gap-3 mb-2">
+<div class="w-1.5 h-6 bg-primary-container shadow-[0_0_8px_#C8102E]"></div>
+<span class="font-label-caps text-primary text-[10px]">PREMIER</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-white">JULIAN MARX</h3>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Position 3: original Elevating Global Talent section -->
+<section class="relative py-xl denim-texture overflow-hidden">
+<div class="absolute inset-0 opacity-20 pointer-events-none">
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-background/40 to-background"></div>
+</div>
+<div class="container mx-auto px-margin relative z-10 grid md:grid-cols-2 gap-gutter items-center">
+<div class="order-2 md:order-1">
+<span class="font-label-caps text-primary uppercase tracking-[0.3em] block mb-4">Established Excellence</span>
+<h2 class="font-display-xl text-display-xl text-on-background mb-6">Elevating Global Talent</h2>
+<p class="font-body-lg text-body-lg text-secondary max-w-xl mb-10">Premier artist management and global music services designed for the elite industry standard. We build legacies, not just careers.</p>
+<div class="flex gap-4">
+<button class="px-8 py-4 metallic-red font-label-caps text-on-primary-container uppercase tracking-widest rounded-sm transition-transform active:scale-95">View Roster</button>
+<button class="px-8 py-4 border border-outline-variant font-label-caps text-on-background uppercase tracking-widest rounded-sm hover:bg-white/10 transition-colors">Our Approach</button>
+</div>
+</div>
+<div class="order-1 md:order-2 flex justify-center">
+<div class="relative group">
+<div class="absolute -inset-4 bg-primary-container/20 blur-3xl rounded-full group-hover:bg-primary-container/30 transition-all duration-700"></div>
+<img alt="JF Global Music Branding" class="w-full max-w-lg relative z-10 hover:brightness-110 transition-all duration-1000" src="https://lh3.googleusercontent.com/aida/ADBb0ujO6nDMmyg8U1VKoBgNqaLW2N1jcO0tvvwTAsKUYV8_EE5qZXHMwmuiahHerEfz0N7WAaIrndPz-qLDHhNzidKEVl69eZwp2oQfZCCVLIZL8K1lUJUFvu1UxzwGKvcMfdFQPrXB1yRD2Na2YSZ4jP2ZbWDbqWo_hspDJW0WnqIkdPi1zcSu6u-wtmjKGKHEDtJ86iGIhGH6qvOu86AkzxClZdQbxjCphcjZVg5XuV2qv4I-wNd267qS3BhmO8Pv_9NoNumhDGc6yQ"/>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-xl bg-surface border-t border-white/10">
+<div class="max-w-4xl mx-auto px-margin text-center">
+<div class="w-12 h-1 bg-primary-container mx-auto mb-8 shadow-[0_0_8px_#C8102E]"></div>
+<h2 class="font-headline-lg text-headline-lg mb-8 text-on-surface">The Architecture of Sound</h2>
+<p class="font-body-lg text-body-lg text-secondary leading-relaxed mb-6">
+                JF Global Music exists at the intersection of technical precision and artistic intuition. We don't just manage artists; we engineer environments where vision can flourish without restriction. Our mission is to provide the high-stakes framework necessary for global icons to command the stage.
+            </p>
+<p class="font-body-lg text-body-lg text-secondary leading-relaxed">
+                By leveraging deep industry insights and a sophisticated global network, we transform raw talent into enduring cultural institutions. Sophisticated. Industrial. Inherently Prestigious.
+            </p>
+</div>
+</section>
+<!-- Services Brief -->
+<section class="py-xl bg-surface border-t border-white/10">
+<div class="container mx-auto px-margin">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="space-y-6">
+<div class="w-14 h-14 rounded-full metallic-silver flex items-center justify-center">
+<span class="material-symbols-outlined text-zinc-900" style="font-variation-settings: 'FILL' 1;">account_balance</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Management</h3>
+<p class="font-body-md text-secondary">Strategic guidance and career architecture designed for longevity and global market domination.</p>
+<div class="h-0.5 w-10 bg-primary-container shadow-[0_0_8px_#C8102E]"></div>
+</div>
+<div class="space-y-6">
+<div class="w-14 h-14 rounded-full metallic-silver flex items-center justify-center">
+<span class="material-symbols-outlined text-zinc-900" style="font-variation-settings: 'FILL' 1;">calendar_today</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Booking</h3>
+<p class="font-body-md text-secondary">Securing premier venues and festivals worldwide through an exclusive network of international promoters.</p>
+<div class="h-0.5 w-10 bg-primary-container shadow-[0_0_8px_#C8102E]"></div>
+</div>
+<div class="space-y-6">
+<div class="w-14 h-14 rounded-full metallic-silver flex items-center justify-center">
+<span class="material-symbols-outlined text-zinc-900" style="font-variation-settings: 'FILL' 1;">campaign</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Promotion</h3>
+<p class="font-body-md text-secondary">High-impact marketing campaigns that cut through the noise and establish dominant brand presence.</p>
+<div class="h-0.5 w-10 bg-primary-container shadow-[0_0_8px_#C8102E]"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-xl denim-texture relative overflow-hidden border-t border-white/10">
+<div class="absolute inset-0 bg-red-950/10 pointer-events-none"></div>
+<div class="container mx-auto px-margin relative z-10 text-center">
+<h2 class="font-display-xl text-headline-lg md:text-display-xl mb-10 max-w-4xl mx-auto text-on-background">Ready to Scale Your Global Presence?</h2>
+<p class="font-body-lg text-body-lg text-secondary mb-12 max-w-2xl mx-auto">We are currently accepting inquiries for elite talent looking to transcend regional boundaries.</p>
+<button class="px-12 py-5 metallic-red font-label-caps text-on-primary-container uppercase tracking-[0.2em] rounded-sm transition-transform active:scale-95 text-lg">Join Our Roster</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#1e2022] border-t border-white/10 backdrop-blur-md">
+<div class="w-full max-w-7xl mx-auto py-16 px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex flex-col items-center md:items-start gap-4">
+<img alt="JF Global Music Logo" class="h-8 w-auto grayscale brightness-200" src="https://lh3.googleusercontent.com/aida/ADBb0uh2ID9sZePYOEfCWf8VYIeLs9jiDVj8_naYoYkePeb3I55hxFkJDVqxx0SYwrwjRYyUvlmFqcKdEZZRmiUJ3QrM7xIGsh2kQHVTU8MQPWAa0yMe8Nuzb0Xd1v46PLeUwA6mC3vjUH_--_sbMJwg40TFllzyVSGecR6ONSnA2wUVSuuhEI06_Hs0y2uwITxYST8512txzPIQLXdTWjlvhC2FGR2Cvq98wTtupoYJSN6y1Q1VRoQJ-7uYcBPs6XQMpSUWwjcEiHJtrA"/>
+<p class="font-manrope text-[10px] uppercase tracking-widest text-zinc-400">© 2024 JF Global Music Management</p>
+</div>
+<div class="flex gap-10">
+<a class="font-manrope text-[10px] uppercase tracking-widest text-zinc-400 hover:text-red-500 transition-colors" href="#">Artists</a>
+<a class="font-manrope text-[10px] uppercase tracking-widest text-zinc-400 hover:text-red-500 transition-colors" href="#">Bookings</a>
+<a class="font-manrope text-[10px] uppercase tracking-widest text-zinc-400 hover:text-red-500 transition-colors" href="#">Press</a>
+<a class="font-manrope text-[10px] uppercase tracking-widest text-zinc-400 hover:text-red-500 transition-colors" href="#">Terms</a>
+</div>
+<div class="flex gap-4">
+<div class="w-8 h-8 flex items-center justify-center border border-zinc-700 text-zinc-400 hover:text-red-500 hover:border-red-500 transition-all cursor-pointer">
+<span class="material-symbols-outlined text-sm">public</span>
+</div>
+<div class="w-8 h-8 flex items-center justify-center border border-zinc-700 text-zinc-400 hover:text-red-500 hover:border-red-500 transition-all cursor-pointer">
+<span class="material-symbols-outlined text-sm">share</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
